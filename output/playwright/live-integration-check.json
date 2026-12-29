@@ -1,0 +1,153 @@
+{
+  "checkedAt": "2026-09-26T20:45:29.142Z",
+  "commit": "46808992f5c057b41604b39e0e329eab10a96465",
+  "deployment": 6684013556,
+  "services": 87,
+  "categories": 8,
+  "catalogueSitemapURLs": 9,
+  "pages": [
+    {
+      "route": "/bathroom-renovation/",
+      "status": 200,
+      "canonical": "https://hpsg.co.uk/bathroom-renovation/",
+      "footerLinks": 1,
+      "metaNoindex": false
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "canonical": "https://hpsg.co.uk/",
+      "footerLinks": 1,
+      "metaNoindex": false
+    },
+    {
+      "route": "/painting-decorating/",
+      "status": 200,
+      "canonical": "https://hpsg.co.uk/painting-decorating/",
+      "footerLinks": 1,
+      "metaNoindex": false
+    },
+    {
+      "route": "/kitchen-renovation/",
+      "status": 200,
+      "canonical": "https://hpsg.co.uk/kitchen-renovation/",
+      "footerLinks": 1,
+      "metaNoindex": false
+    },
+    {
+      "route": "/other-services/",
+      "status": 200,
+      "canonical": "https://hpsg.co.uk/other-services/",
+      "footerLinks": 1,
+      "metaNoindex": false
+    },
+    {
+      "route": "/other-services/design-and-planning/",
+      "status": 200,
+      "canonical": "https://hpsg.co.uk/other-services/design-and-planning/",
+      "footerLinks": 1,
+      "metaNoindex": false
+    },
+    {
+      "route": "/light-refurbishment/",
+      "status": 200,
+      "canonical": "https://hpsg.co.uk/light-refurbishment/",
+      "footerLinks": 1,
+      "metaNoindex": false
+    },
+    {
+      "route": "/other-services/building-projects/",
+      "status": 200,
+      "canonical": "https://hpsg.co.uk/other-services/building-projects/",
+      "footerLinks": 1,
+      "metaNoindex": false
+    },
+    {
+      "route": "/other-services/joinery-and-interiors/",
+      "status": 200,
+      "canonical": "https://hpsg.co.uk/other-services/joinery-and-interiors/",
+      "footerLinks": 1,
+      "metaNoindex": false
+    },
+    {
+      "route": "/other-services/property-care/",
+      "status": 200,
+      "canonical": "https://hpsg.co.uk/other-services/property-care/",
+      "footerLinks": 1,
+      "metaNoindex": false
+    },
+    {
+      "route": "/other-services/floors-and-finishes/",
+      "status": 200,
+      "canonical": "https://hpsg.co.uk/other-services/floors-and-finishes/",
+      "footerLinks": 1,
+      "metaNoindex": false
+    },
+    {
+      "route": "/other-services/heating-plumbing-electrical/",
+      "status": 200,
+      "canonical": "https://hpsg.co.uk/other-services/heating-plumbing-electrical/",
+      "footerLinks": 1,
+      "metaNoindex": false
+    },
+    {
+      "route": "/privacy/",
+      "status": 200,
+      "canonical": "https://hpsg.co.uk/privacy/",
+      "footerLinks": 1,
+      "metaNoindex": true
+    },
+    {
+      "route": "/other-services/roofs-windows-security/",
+      "status": 200,
+      "canonical": "https://hpsg.co.uk/other-services/roofs-windows-security/",
+      "footerLinks": 1,
+      "metaNoindex": false
+    },
+    {
+      "route": "/contact/",
+      "status": 200,
+      "canonical": "https://hpsg.co.uk/contact/",
+      "footerLinks": 1,
+      "metaNoindex": false
+    },
+    {
+      "route": "/other-services/gardens-and-outdoor/",
+      "status": 200,
+      "canonical": "https://hpsg.co.uk/other-services/gardens-and-outdoor/",
+      "footerLinks": 1,
+      "metaNoindex": false
+    },
+    {
+      "route": "/terms/",
+      "status": 200,
+      "canonical": "https://hpsg.co.uk/terms/",
+      "footerLinks": 1,
+      "metaNoindex": true
+    }
+  ],
+  "contactMode": "Prepare email",
+  "whatsapp": "447459345456",
+  "withdrawal": [
+    {
+      "url": "https://hampsteadrenovationsgroup.co.uk/",
+      "status": 410,
+      "robots": "noindex, nofollow, nosnippet"
+    },
+    {
+      "url": "https://www.hampsteadrenovationsgroup.co.uk/",
+      "status": 410,
+      "robots": "noindex, nofollow, nosnippet"
+    },
+    {
+      "url": "https://hampsteadrenovationsgroup.co.uk/api/lead",
+      "status": 410,
+      "robots": "noindex, nofollow, nosnippet"
+    },
+    {
+      "url": "https://hampsteadrenovationsgroup.co.uk/sitemap.xml",
+      "status": 410,
+      "robots": "noindex, nofollow, nosnippet"
+    }
+  ]
+}
